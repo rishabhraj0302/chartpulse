@@ -1,0 +1,6 @@
+{
+  "name": "ChartPulse",
+  "description": "AI-powered NSE stock screener, multi-timeframe scanner, options intelligence, backtester, and trading terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
